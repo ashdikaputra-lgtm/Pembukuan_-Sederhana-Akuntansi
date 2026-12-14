@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #eff5ff;
+  --surface: #ffffff;
+  --surface-alt: #e3edff;
+  --ink: #0a1d47;
+  --muted: #4b618f;
+  --line: #cddcf6;
+  --soft: #e2ecff;
+
+  /* Biru & Kuning Emas sesuai logo Pembukuan Sederhana */
+  --brand: #0a58ed;
+  --brand-hover: #0848c7;
+  --brand-ink: #ffffff;
+  --hero1: #092c7a;
+  --hero2: #0d5bf0;
+  --hero-ink: #ffffff;
+
+  --accent: #ffc425;
+  --accent-ink: #291c00;
+
+  --good: #0f7650;
+  --good-soft: #dcf6eb;
+  --bad: #c0392b;
+  --bad-soft: #fde7e4;
+
+  --c1: #0a58ed;
+  --c2: #ffc425;
+  --c3: #6fa0f7;
+  --c4: #1d3c82;
+
+  --f-head: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --f-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+
+  color-scheme: light;
+}
+
+:root.dark,
+:root[data-theme="dark"] {
+  --bg: #061026;
+  --surface: #0d1b3b;
+  --surface-alt: #13254f;
+  --ink: #ecf2ff;
+  --muted: #93a9d6;
+  --line: #1f3466;
+  --soft: #132552;
+
+  --brand: #4e8df8;
+  --brand-hover: #6aa1ff;
+  --brand-ink: #04102b;
+  --hero1: #081b4b;
+  --hero2: #1240a8;
+  --hero-ink: #f1f6ff;
+
+  --accent: #ffc93c;
+  --accent-ink: #241800;
+
+  --good: #4cd4a0;
+  --good-soft: #0f362d;
+  --bad: #ff8a7a;
+  --bad-soft: #3c191b;
+
+  --c1: #4e8df8;
+  --c2: #ffc93c;
+  --c3: #83aff9;
+  --c4: #bfd4fc;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--f-body);
+  font-size: 15px;
+  line-height: 1.5;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+input,
+select,
+textarea {
+  color-scheme: inherit;
+}
+
+option {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+.font-head {
+  font-family: var(--f-head);
+}
+
+.font-mono-num {
+  font-family: var(--f-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

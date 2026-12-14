@@ -1,0 +1,6 @@
+{
+  "name": "Pembukuan Sederhana",
+  "description": "Aplikasi pembukuan akuntansi UMKM berbahasa Indonesia dengan tema biru, mode terang/gelap/sistem, jurnal berimbang, faktur & jatuh tempo, rekonsiliasi bank, pajak & e-Faktur, aset tetap & penyusutan, gaji, kamera struk, penutupan periode, serta login tim & log perubahan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
