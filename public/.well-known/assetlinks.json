@@ -1,12 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "app.run.asia_east1.pembukuan_sederhana_639996079355.twa",
-      "sha256_cert_fingerprints": [
-        "AF:0A:73:57:13:30:8E:7B:93:88:D4:E7:1B:87:93:2E:3B:37:EF:16:AB:AF:00:D8:20:0E:9E:EE:E7:FB:46:BB"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.ashdikaputra.pembukuan__sederhana_akuntansi.twa",
+        "sha256_cert_fingerprints": ["94:DE:40:CC:1A:F7:BA:D2:F4:AD:8F:10:9F:24:85:DB:D0:C6:B6:F3:D4:B9:BE:2F:3D:0C:C1:20:89:73:65:FB"]
+      }
+    }]
